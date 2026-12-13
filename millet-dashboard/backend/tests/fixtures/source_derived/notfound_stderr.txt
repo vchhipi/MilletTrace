@@ -1,0 +1,1 @@
+Error: endorsement failure during query. response: status:500 message:"batch B-NOT-THERE does not exist"

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f3f0e8;
+  --color-surface: #fffdf8;
+  --color-ink: #252d26;
+  --color-muted: #74766c;
+  --color-line: #d9d5c9;
+  --color-sage: #52765b;
+  --color-sage-dark: #294b35;
+  --color-sage-soft: #e1e9dc;
+  --color-mustard: #bd8b36;
+  --color-mustard-soft: #f2e7ce;
+  --color-danger: #a64d3f;
+  --color-danger-soft: #f4e2dc;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+::selection {
+  background: #cbd8c5;
+  color: #203b29;
+}
+
+a {
+  text-decoration: none;
+}
+
+button, a, input, select {
+  transition: all 160ms ease;
+}
+
+.surface-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+}
+
+.section-heading {
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid #52765b;
+  outline-offset: 3px;
+}

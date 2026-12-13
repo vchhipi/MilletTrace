@@ -1,0 +1,4 @@
+{
+  "source": "indexed outputs grouped by transformationId; inputs read from the ledger",
+  "transformations": []
+}

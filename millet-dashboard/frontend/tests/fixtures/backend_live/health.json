@@ -1,0 +1,25 @@
+{
+  "allowPartialWrites": false,
+  "backendReady": true,
+  "fabricReachable": true,
+  "indexedBatches": 1,
+  "recovery": {
+    "closureSize": 1,
+    "importedRows": 1,
+    "indexedBatches": 1,
+    "limitations": [
+      "The chaincode has no query-all function, so the backend cannot enumerate batches on the ledger.",
+      "Records store parentIds only, so descendants of a recovered batch cannot be discovered.",
+      "Transformation records (TRANSFORMATION:<id>: operator, inputIds, declaredLossDmKg) have no query function. Only transformationId on each output is available.",
+      "The oracle's duplicate-transformation check covers only transformations reachable from the recovered set.",
+      "Oracle accepted_log and rejected_log cannot be rebuilt from the ledger."
+    ],
+    "notes": [],
+    "seedCount": 1,
+    "seedsConfigured": true,
+    "status": "PARTIAL",
+    "unresolvedAttempts": []
+  },
+  "startupError": null,
+  "writesEnabled": false
+}

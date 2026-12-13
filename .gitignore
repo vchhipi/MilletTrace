@@ -1,0 +1,29 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Local databases
+*.sqlite3
+*.db
+
+# Backups and temporary files
+*.backup
+*.bak*
+*_backup*
+.DS_Store
+
+# Generated chaincode package
+milletcc_ccaas.tar.gz

@@ -1,0 +1,37 @@
+{
+  "ancestorsReadable": true,
+  "childrenFromConsumedFlag": "no transformation child exists on the ledger (consumed=false)",
+  "descendants": {
+    "available": false,
+    "reason": "The chaincode has no reverse-descendant query. Children are known only if this backend indexed them."
+  },
+  "edges": [],
+  "limitations": [
+    "The chaincode has no query-all function, so the backend cannot enumerate batches on the ledger.",
+    "Records store parentIds only, so descendants of a recovered batch cannot be discovered.",
+    "Transformation records (TRANSFORMATION:<id>: operator, inputIds, declaredLossDmKg) have no query function. Only transformationId on each output is available."
+  ],
+  "nodes": [
+    {
+      "batchId": "B-RAW-001",
+      "inIndex": true,
+      "onLedger": true,
+      "record": {
+        "batchId": "B-RAW-001",
+        "consumed": false,
+        "createdAt": "2026-01-10T08:00:00",
+        "crop": "finger millet",
+        "kind": "raw",
+        "lastEventAt": "2026-01-10T08:00:00",
+        "moisturePct": 12,
+        "origin": "Koraput",
+        "owner": "CoopA",
+        "parentIds": [],
+        "quantityKg": 1000,
+        "status": "active",
+        "transformationId": null
+      }
+    }
+  ],
+  "root": "B-RAW-001"
+}

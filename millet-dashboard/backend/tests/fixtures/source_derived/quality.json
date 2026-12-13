@@ -1,0 +1,1 @@
+{"batchId":"B-RAW-001","events":[{"docType":"quality","eventId":"Q-B-RAW-001-1","batchId":"B-RAW-001","previousMoisturePct":12,"newMoisturePct":11,"changePp":-1,"timestamp":"2026-02-01T12:00:00","eventType":"MOISTURE","verificationStatus":"CHAINCODE_CHECKED"}]}

@@ -1,0 +1,14 @@
+{
+  "name": "millet-genealogy-chaincode",
+  "version": "1.0.0",
+  "description": "Millet batch genealogy chaincode (Fabric 2.5, chaincode-as-a-service)",
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "fabric-chaincode-node server --chaincode-address=$CHAINCODE_SERVER_ADDRESS --chaincode-id=$CHAINCODE_ID"
+  },
+  "dependencies": {
+    "fabric-contract-api": "^2.5.0",
+    "fabric-shim": "^2.5.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "provenance": "Captured by the project owner on the Mac with scripts/cc.sh (read-only queries) and pasted into the session on 2026-12-12. Copied verbatim by the assistant; the assistant did not run these commands. The pasted output for the missing-batch case did not show which stream the error was printed to, so stream is recorded as stderr; the client accepts either. Exit code 1 was shown.",
+  "captures": [
+    {"file": "readbatch_B-RAW-001.json", "fn": "ReadBatch", "batchId": "B-RAW-001", "stream": "stdout", "exit": 0},
+    {"file": "history_B-RAW-001.json", "fn": "GetBatchHistory", "batchId": "B-RAW-001", "stream": "stdout", "exit": 0},
+    {"file": "quality_B-RAW-001.json", "fn": "GetQualityHistory", "batchId": "B-RAW-001", "stream": "stdout", "exit": 0},
+    {"file": "readbatch_B-NOT-THERE.txt", "fn": "ReadBatch", "batchId": "B-NOT-THERE", "stream": "stderr", "exit": 1}
+  ]
+}

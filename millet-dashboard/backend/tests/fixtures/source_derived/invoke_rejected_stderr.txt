@@ -1,0 +1,1 @@
+Error: endorsement failure during invoke. response: status:500 message:"batch B-RAW-009 does not exist"

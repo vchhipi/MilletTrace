@@ -1,0 +1,48 @@
+{
+  "backendIndex": {
+    "attempt_id": "ledger-import",
+    "batch_id": "B-RAW-001",
+    "consumed": 0,
+    "crop": "finger millet",
+    "indexed_at": "2026-12-11T19:45:12+00:00",
+    "origin_kind": "seed",
+    "parent_ids": [],
+    "txid": null
+  },
+  "childrenInIndex": [],
+  "childrenNote": "Only children known to the backend index. The ledger cannot list descendants.",
+  "ledger": {
+    "batchId": "B-RAW-001",
+    "consumed": false,
+    "createdAt": "2026-01-10T08:00:00",
+    "crop": "finger millet",
+    "docType": "batch",
+    "lastEventAt": "2026-01-10T08:00:00",
+    "moisturePct": 12,
+    "origin": "Koraput",
+    "owner": "CoopA",
+    "parentIds": [],
+    "quantityKg": 1000
+  },
+  "ledgerHistory": [
+    {
+      "isDelete": false,
+      "state": {
+        "batchId": "B-RAW-001",
+        "consumed": false,
+        "createdAt": "2026-01-10T08:00:00",
+        "crop": "finger millet",
+        "docType": "batch",
+        "lastEventAt": "2026-01-10T08:00:00",
+        "moisturePct": 12,
+        "origin": "Koraput",
+        "owner": "CoopA",
+        "parentIds": [],
+        "quantityKg": 1000
+      },
+      "txId": "edb1801ed9e98095644aa6da2d058422eb84c0e58ca37d76536ddc762ee22343"
+    }
+  ],
+  "ok": true,
+  "qualityEvents": []
+}
