@@ -12,6 +12,21 @@ MilletTrace explores blockchain-based tracking of millet batches across the supp
 - View batch information through a web dashboard.
 - Analyse millet production trends across Indian states.
 
+
+## Dashboard Preview
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Batch Details
+![Batch Details](screenshots/batch-details.png)
+
+### Individual Batch Details
+![Individual Batch Details](screenshots/individual-batch-details.png)
+
+### MilletTrace Demo
+![MilletTrace Demo](screenshots/demo.png)
+
 ## Technology Stack
 
 - **Blockchain:** Hyperledger Fabric
